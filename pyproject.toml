@@ -1,0 +1,42 @@
+[project]
+name = "speclens"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sawgatio", email = "chhetrisawgat54@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "google-genai>=3.12.0",
+    "numpy>=2.4.6",
+    "pandas>=3.1.2",
+    "pgvector>=0.5.1",
+    "psycopg[binary]>=3.3.10",
+    "python-dotenv>=1.2.4",
+    "sentence-transformers>=6.3.0",
+    "torch>=2.16.0",
+]
+
+[project.scripts]
+speclens = "speclens:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.uv.build-backend]
+module-root = ""
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
