@@ -1,0 +1,4 @@
+mode,n_queries,recall@5,mrr,p50_latency_ms
+dense,8,1.0,0.875,6984.3
+hybrid,8,1.0,0.875,6699.4
+hybrid_rerank,8,0.75,0.5417,10836.2
